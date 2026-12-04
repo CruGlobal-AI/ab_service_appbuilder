@@ -1,6 +1,6 @@
 {
    "name": "appbuilder",
-   "version": "1.6.39+p11700",
+   "version": "1.6.40+p11800",
    "description": "(AppBuilder) A multi-tenant aware service to process our AppBuilder requests.",
    "type": "module",
    "main": "app.js",
